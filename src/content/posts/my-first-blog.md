@@ -1,7 +1,7 @@
 ---
 author: Bing Xue
 pubDatetime: 2026-11-24T11:32:11.000Z
-modDatetime: 
+modDatetime:
 title: My First Blog Post
 featured: false
 draft: false
@@ -27,5 +27,5 @@ Before I started using Astro to write a post, it was tedious to edit the `.html`
 I set up a $\LaTeX$ environment, so it is easy for me to write mathmatical formulas like $E=mc^2$ or
 
 $$
-\zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n^s} = \prod_{p}\frac{1}{1-p^{-s}}. 
+\zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n^s} = \prod_{p}\frac{1}{1-p^{-s}}.
 $$

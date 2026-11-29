@@ -21,8 +21,8 @@ import {
   rehypeInlineToc,
 } from "./src/utils/rehypeInlineToc";
 import config from "./astro-paper.config";
-import remarkMath from "remark-math"; 
-import rehypeKatex from "rehype-katex"; 
+import remarkMath from "remark-math";
+import rehypeKatex from "rehype-katex";
 
 export default defineConfig({
   site: config.site.url,
