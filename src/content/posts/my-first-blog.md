@@ -10,7 +10,7 @@ tags:
 description: This is my first blog post.
 ---
 
-This is my first blog. I want to share my thoughts and practice English by writing blog posts.
+This is my first blog post. I want to share my thoughts and practice English by writing blog posts.
 
 ## A Beautiful Page
 
